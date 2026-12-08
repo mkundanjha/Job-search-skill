@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "job-search-skills",
+  "description": "Skills that help with job hunting: research a company before you apply or interview.",
+  "owner": {
+    "name": "mkundanjha",
+    "url": "https://github.com/mkundanjha"
+  },
+  "plugins": [
+    {
+      "name": "job-search-skills",
+      "description": "Job search skills: /job-search-init sets up your profile; /company-review researches a company's size, culture, ratings and tech salaries.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

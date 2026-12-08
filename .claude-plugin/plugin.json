@@ -1,0 +1,8 @@
+{
+  "name": "job-search-skills",
+  "description": "Job search skills: /job-search-init sets up your profile; /company-review researches a company's size, culture, ratings and tech salaries.",
+  "version": "0.1.0",
+  "author": { "name": "mkundanjha", "url": "https://github.com/mkundanjha" },
+  "license": "MIT",
+  "keywords": ["jobs", "career", "research", "salary"]
+}
